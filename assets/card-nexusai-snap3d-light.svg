@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="NexusAI + Snap3D. Agents that research a company and write the pitch, and one product photo turned into a 3D model.">
+<rect x="1" y="1" width="478" height="204" rx="12" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(410 26)" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l16 9v17l-16 9-16-9V11zM5 11l16 9 16-9M21 20v17"/></g>
+<text x="28" y="54" font-size="25" font-weight="700" letter-spacing="-.4" fill="#1f2328">NexusAI + Snap3D</text>
+<text x="28" y="96" font-size="16.5" fill="#59636e">Agents that research a company and write the pitch,</text>
+<text x="28" y="120" font-size="16.5" fill="#59636e">and one product photo turned into a 3D model.</text>
+<rect x="28" y="152" width="100" height="28" rx="14" fill="#ddf4ff"/><text x="78" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#0969da">LangGraph</text><rect x="136" y="152" width="83" height="28" rx="14" fill="#ddf4ff"/><text x="177.5" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#0969da">FastAPI</text><rect x="227" y="152" width="66" height="28" rx="14" fill="#ddf4ff"/><text x="260" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#0969da">React</text><rect x="301" y="152" width="83" height="28" rx="14" fill="#ddf4ff"/><text x="342.5" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#0969da">TripoSR</text>
+</svg>

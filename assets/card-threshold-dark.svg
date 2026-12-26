@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Threshold. A walkable world run by AI agents that review and ship code, and ask before anything irreversible.">
+<rect x="1" y="1" width="478" height="204" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(410 26)" fill="none" stroke="#4493f8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34V4h22v30M2 34h36M24 19h.01M30 4l8 5v25"/></g>
+<text x="28" y="54" font-size="25" font-weight="700" letter-spacing="-.4" fill="#f0f6fc">Threshold</text>
+<text x="28" y="96" font-size="16.5" fill="#9198a1">A walkable world run by AI agents that review and</text>
+<text x="28" y="120" font-size="16.5" fill="#9198a1">ship code, and ask before anything irreversible.</text>
+<rect x="28" y="152" width="108" height="28" rx="14" fill="#15233b"/><text x="82" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#4493f8">TypeScript</text><rect x="144" y="152" width="83" height="28" rx="14" fill="#15233b"/><text x="185.5" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#4493f8">Next.js</text><rect x="235" y="152" width="49" height="28" rx="14" fill="#15233b"/><text x="259.5" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#4493f8">MCP</text><rect x="292" y="152" width="74" height="28" rx="14" fill="#15233b"/><text x="329" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="#4493f8">Gemini</text>
+</svg>
