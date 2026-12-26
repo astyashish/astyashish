@@ -1,0 +1,45 @@
+name: Profile art
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/profile-art.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Publish to the output branch
+        run: |
+          if git fetch origin output; then
+            git worktree add -B output ../output origin/output
+          else
+            git worktree add --orphan -b output ../output
+          fi
+          cp dist/*.svg ../output/
+          cd ../output
+          git add -- *.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet || git commit -m 'chore: update profile art'
+          git push origin output
