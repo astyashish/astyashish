@@ -7,7 +7,7 @@ const THEMES = {
 };
 const S = 34; // cube edge
 const H = S * Math.sqrt(3) / 2;
-const pt = (x, y, z) => [960 + (x - y) * H, 196 + (x + y) * S / 2 - z * S].map((n) => n.toFixed(1)).join(',');
+const pt = (x, y, z) => [960 + (x - y) * H, 174 + (x + y) * S / 2 - z * S].map((n) => n.toFixed(1)).join(',');
 const face = (points, fill, line) => `<polygon points="${points.join(' ')}" fill="${fill}" stroke="${line}" stroke-width="1.25" stroke-linejoin="round"/>`;
 
 function cube(x, y, z, t) {
