@@ -29,6 +29,12 @@ jobs:
             dist/snake-light.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Activity card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: node scripts/render-activity.mjs
+
       - name: Publish to the output branch
         run: |
           if git fetch origin output; then
